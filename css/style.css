@@ -120,3 +120,12 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+#contact a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+#contact a:hover {
+  color: #aaaaaa;
+}
